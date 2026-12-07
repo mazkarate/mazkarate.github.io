@@ -106,8 +106,16 @@ h3 {
   line-height: 1.35;
   margin: 0 0 4px;
 }
-h3 a { color: var(--ink); }
-h3 a:hover { color: var(--link); }
+h3 a { color: var(--link); }
+
+/* Paperclip icon: marks papers with a downloadable draft */
+.clip {
+  width: 0.85em;
+  height: 0.85em;
+  vertical-align: -0.08em;
+  margin-right: 2px;
+}
+h3 .clip { color: var(--accent); }
 
 .meta   { font-size: 0.95em; }
 .status { font-size: 0.95em; color: var(--accent); }
@@ -118,8 +126,23 @@ h3 a:hover { color: var(--link); }
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 4px 18px;
-  font-size: 0.9em;
+  gap: 8px 8px;
+  font-size: 0.88em;
+}
+/* File buttons and abstract toggle share a pill look */
+.extras .file,
+.extras summary {
+  display: inline-block;
+  padding: 2px 11px;
+  border: 1px solid #d9cfc6;
+  border-radius: 999px;
+  background: #fff;
+  line-height: 1.6;
+}
+.extras .file:hover,
+.extras summary:hover {
+  border-color: var(--accent);
+  text-decoration: none !important;
 }
 .extras details[open] { flex-basis: 100%; }
 .extras summary {
