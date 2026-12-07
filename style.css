@@ -119,6 +119,8 @@ h3 a { color: var(--link); }
 h3 .clip { color: var(--accent); }
 
 .meta   { font-size: 0.95em; }
+.date   { color: var(--muted); margin-left: 6px; }
+.date::before { content: "· "; }
 .status { font-size: 0.95em; color: var(--accent); }
 .note   { font-size: 0.88em; color: var(--muted); font-style: italic; }
 
