@@ -7,50 +7,46 @@
   <meta name="description" content="Miren Azkarate-Askasua, Assistant Professor of Economics at the University of Mannheim. Research on labor markets, market power, unions and wage inequality.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <main class="page">
 
-  <header>
-    <h1>Miren Azkarate-Askasua</h1>
-  </header>
-
-  <main class="content">
-
-    <!-- ============ BIO ============ -->
-    <section class="section">
-      <div class="bio-container">
-        <!-- Add a photo by saving it as photo.jpg in this folder. If the file is missing, the image is hidden. -->
-        <img class="photo" src="photo.jpg" alt="Miren Azkarate-Askasua" onerror="this.remove()">
-        <div class="bio-text">
-          <p><strong>Assistant Professor</strong> — University of Mannheim, Department of Economics</p>
-          <p><strong>Affiliations</strong> — Collaborative Research Center Transregio 224; Rockwool Foundation Berlin (RFBerlin)</p>
-          <p>Research interests: labor economics, macroeconomics, labor market power, unions, wage inequality.</p>
-          <p class="links">
-            <a href="files/CV_AzkarateAskasua.pdf" target="_blank">CV</a>
-            <span class="sep">·</span>
-            <a href="mailto:azkarate-askasua@uni-mannheim.de">azkarate-askasua@uni-mannheim.de</a>
-          </p>
-          <p class="address">L7, 3-5, 68161 Mannheim, Germany</p>
-        </div>
+    <!-- ============ INTRO ============ -->
+    <section class="intro">
+      <div class="intro-text">
+        <h1>Miren Azkarate-Askasua</h1>
+        <p class="role">Assistant Professor of Economics<br>University of Mannheim</p>
+        <p class="bio">
+          I work on labor economics and macroeconomics, with a focus on labor market power,
+          unions and wage inequality.
+        </p>
+        <p class="affil">
+          Affiliated with the Collaborative Research Center Transregio 224 and
+          the Rockwool Foundation Berlin (RFBerlin).
+        </p>
+        <ul class="contact">
+          <li><a href="files/CV_AzkarateAskasua.pdf" target="_blank">CV</a></li>
+          <li><a href="mailto:azkarate-askasua@uni-mannheim.de">azkarate-askasua@uni-mannheim.de</a></li>
+          <li class="muted">L7, 3-5, 68161 Mannheim</li>
+        </ul>
       </div>
+      <img class="photo" src="photo.jpg" alt="Miren Azkarate-Askasua" width="480" height="600">
     </section>
 
     <!-- ============ WORKING PAPERS ============ -->
-    <section class="section">
+    <section>
       <h2>Working Papers</h2>
 
       <article class="paper">
-        <p class="paper-title">
-          <a href="files/union_firm.pdf" target="_blank">Union and Firm Labor Market Power</a>
-        </p>
-        <p class="paper-meta">
-          with Miguel Zerecero<br>
-          <span class="status">Revise and resubmit (2nd round), <em>Econometrica</em></span><br>
-          <span class="note">Previously circulated as “The Aggregate Effects of Labor Market Concentration”</span>
-        </p>
-        <div class="paper-extras">
+        <h3><a href="files/union_firm.pdf" target="_blank">Union and Firm Labor Market Power</a></h3>
+        <p class="meta">with Miguel Zerecero</p>
+        <p class="status">Revise and resubmit (2nd round), <em>Econometrica</em></p>
+        <p class="note">Previously circulated as “The Aggregate Effects of Labor Market Concentration”</p>
+        <div class="extras">
+          <a href="files/union_firm_app.pdf" target="_blank">appendix</a>
+          <a href="files/union_firm_supp_material.pdf" target="_blank">supplementary material</a>
           <details>
             <summary>abstract</summary>
             <p class="abstract">
@@ -67,20 +63,15 @@
               welfare losses.
             </p>
           </details>
-          <a class="extra" href="files/union_firm_app.pdf" target="_blank">appendix</a>
-          <a class="extra" href="files/union_firm_supp_material.pdf" target="_blank">supplementary material</a>
         </div>
       </article>
 
       <article class="paper">
-        <p class="paper-title">
-          <a href="files/cluster_bias.pdf" target="_blank">No More Limited Mobility Bias: Exploring the Heterogeneity of Labor Markets</a>
-        </p>
-        <p class="paper-meta">
-          with Miguel Zerecero<br>
-          <span class="note">Previously circulated as “Correcting Small Sample Bias in Linear Models with Many Covariates”</span>
-        </p>
-        <div class="paper-extras">
+        <h3><a href="files/cluster_bias.pdf" target="_blank">No More Limited Mobility Bias: Exploring the Heterogeneity of Labor Markets</a></h3>
+        <p class="meta">with Miguel Zerecero</p>
+        <p class="note">Previously circulated as “Correcting Small Sample Bias in Linear Models with Many Covariates”</p>
+        <div class="extras">
+          <a href="files/cluster_bias_supp_material.pdf" target="_blank">supplementary material</a>
           <details>
             <summary>abstract</summary>
             <p class="abstract">
@@ -95,38 +86,23 @@
               patterns in wage components. In all cases, the corrections are important to interpret the results.
             </p>
           </details>
-          <a class="extra" href="files/cluster_bias_supp_material.pdf" target="_blank">supplementary material</a>
         </div>
       </article>
     </section>
 
     <!-- ============ WORK IN PROGRESS ============ -->
-    <section class="section">
+    <section>
       <h2>Work in Progress</h2>
-      <article class="paper">
-        <p class="paper-title plain">Home Bias and the Gender Wage Gap</p>
-        <p class="paper-meta">with Christian Hellwig and Miguel Zerecero</p>
+      <article class="paper wip">
+        <h3>Home Bias and the Gender Wage Gap</h3>
+        <p class="meta">with Christian Hellwig and Miguel Zerecero</p>
       </article>
-      <article class="paper">
-        <p class="paper-title plain">Peer Effects: Network and Learning</p>
+      <article class="paper wip">
+        <h3>Peer Effects: Network and Learning</h3>
       </article>
     </section>
 
-    <!-- ============ TEACHING ============ -->
-    <section class="section">
-      <h2>Teaching</h2>
-      <ul class="teaching">
-        <li>Macroeconomics (BSc), University of Mannheim</li>
-        <li>Unemployment, Wages and Mobility (BSc), University of Mannheim</li>
-        <li>Topics in Heterogeneity in Macroeconomics (MSc seminar), University of Mannheim</li>
-      </ul>
-    </section>
-
+    <footer>Last updated December 2026</footer>
   </main>
-
-  <footer>
-    <p>Last updated: December 2026</p>
-  </footer>
-
 </body>
 </html>
