@@ -58,6 +58,7 @@ h1 {
   margin: 0 0 22px;
   line-height: 1.45;
 }
+.role a { color: inherit; }
 .bio, .affil { margin: 0 0 12px; max-width: 520px; }
 .affil { color: var(--muted); font-size: 0.95em; }
 
