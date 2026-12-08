@@ -91,6 +91,10 @@ h2 {
   margin: 0 0 26px;
 }
 
+.intro .news { margin: 24px 0 0; }
+.news h2 { margin-bottom: 8px; }
+.news ul { margin: 0; padding-inline-start: 1.25em; }
+
 /* ---------- Papers ---------- */
 .paper {
   border-left: 2px solid var(--accent);
