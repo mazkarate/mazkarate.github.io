@@ -1,7 +1,7 @@
 /* ---------- Colors and fonts: change these to restyle the whole site ---------- */
 :root {
   --ink:    #1f2a37;   /* main text and titles */
-  --accent: #b5532f;   /* terracotta: section labels, paper markers */
+  --accent: #b5532f;   /* terracotta: paper accents */
   --link:   #1d5c8c;   /* links */
   --muted:  #6b7280;
   --rule:   #e6e1dc;
@@ -83,11 +83,11 @@ h1 {
 /* ---------- Section labels ---------- */
 h2 {
   font-family: var(--sans);
-  font-size: 0.8em;
+  font-size: 0.95em;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 2.5px;
-  color: var(--accent);
+  color: #475569;
   margin: 0 0 26px;
 }
 
